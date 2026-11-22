@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-21T10:30:00.943570+00:00",
+  "checkedAt": "2026-11-22T10:33:51.725156+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -588,9 +588,9 @@
       }
     },
     "2603.00729": {
-      "citationCount": 95,
+      "citationCount": 99,
       "url": "https://www.semanticscholar.org/paper/630f18308e963f0c667a0bc7c698191ddf1f5e73",
-      "checkedAt": "2026-11-10T10:41:27.169153+00:00",
+      "checkedAt": "2026-11-22T10:33:51.725156+00:00",
       "paperId": "630f18308e963f0c667a0bc7c698191ddf1f5e73",
       "title": "Qwen3-Coder-Next Technical Report",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2603.00729",
-  "rateLimitedAt": "2026-11-21T10:31:02.436272+00:00",
-  "rateLimitedTitle": "Qwen3-Coder-Next Technical Report"
+  "resumeFrom": "2603.15031",
+  "rateLimitedAt": "2026-11-22T10:34:56.975404+00:00",
+  "rateLimitedTitle": "Attention Residuals"
 }
