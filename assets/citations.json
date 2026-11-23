@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-22T10:33:51.725156+00:00",
+  "checkedAt": "2026-11-23T11:40:02.863066+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -601,9 +601,9 @@
       }
     },
     "2603.15031": {
-      "citationCount": 82,
+      "citationCount": 88,
       "url": "https://www.semanticscholar.org/paper/101549ed507f18e10044d127c99a495bb176956f",
-      "checkedAt": "2026-11-10T10:42:12.035411+00:00",
+      "checkedAt": "2026-11-23T11:34:08.120342+00:00",
       "paperId": "101549ed507f18e10044d127c99a495bb176956f",
       "title": "Attention Residuals",
       "externalIds": {
@@ -614,9 +614,9 @@
       }
     },
     "2603.19220": {
-      "citationCount": 63,
+      "citationCount": 67,
       "url": "https://www.semanticscholar.org/paper/2a119aa94ea1f0b7a9f48fb2718eaa1f1f821bf8",
-      "checkedAt": "2026-11-10T10:42:14.377037+00:00",
+      "checkedAt": "2026-11-23T11:34:40.531049+00:00",
       "paperId": "2a119aa94ea1f0b7a9f48fb2718eaa1f1f821bf8",
       "title": "Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation",
       "externalIds": {
@@ -627,9 +627,9 @@
       }
     },
     "2604.12374": {
-      "citationCount": 54,
+      "citationCount": 60,
       "url": "https://www.semanticscholar.org/paper/cd1f4580a1260e73bf73f438bd7afa247dd794ce",
-      "checkedAt": "2026-11-10T10:42:46.939321+00:00",
+      "checkedAt": "2026-11-23T11:34:52.877499+00:00",
       "paperId": "cd1f4580a1260e73bf73f438bd7afa247dd794ce",
       "title": "Nemotron 3 Super: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
       "externalIds": {
@@ -640,7 +640,7 @@
     "2606.15079": {
       "citationCount": 9,
       "url": "https://www.semanticscholar.org/paper/5ef7aa7efaf62e28fe9402f4d31da8190257403f",
-      "checkedAt": "2026-11-12T10:31:59.474823+00:00",
+      "checkedAt": "2026-11-23T11:40:02.863066+00:00",
       "paperId": "5ef7aa7efaf62e28fe9402f4d31da8190257403f",
       "title": "Ling and Ring 2.6 Technical Report: Efficient and Instant Agentic Intelligence at Trillion-Parameter Scale",
       "externalIds": {
@@ -852,7 +852,7 @@
     "2606.04485": {
       "citationCount": 14,
       "url": "https://www.semanticscholar.org/paper/e2fb872aeae2587e804282e7c55396cb7d60ed38",
-      "checkedAt": "2026-11-12T10:30:21.143374+00:00",
+      "checkedAt": "2026-11-23T11:37:04.664519+00:00",
       "paperId": "e2fb872aeae2587e804282e7c55396cb7d60ed38",
       "title": "LimiX-2M: Mitigating Low-Rank Collapse and Attention Bottlenecks in Tabular Foundation Models",
       "externalIds": {
@@ -1361,9 +1361,9 @@
       }
     },
     "2605.01640": {
-      "citationCount": 12,
+      "citationCount": 14,
       "url": "https://www.semanticscholar.org/paper/169c050e207f2768c6ed4d7b3a267f70e46d3363",
-      "checkedAt": "2026-11-11T10:07:00.003820+00:00",
+      "checkedAt": "2026-11-23T11:34:55.097617+00:00",
       "paperId": "169c050e207f2768c6ed4d7b3a267f70e46d3363",
       "title": "Prescriptive Scaling Laws for Data Constrained Training",
       "externalIds": {
@@ -1374,9 +1374,9 @@
       }
     },
     "2605.26494": {
-      "citationCount": 69,
+      "citationCount": 71,
       "url": "https://www.semanticscholar.org/paper/b2432a7626bd0a4e1f427a59e32b87f75b67204e",
-      "checkedAt": "2026-11-12T10:29:56.072963+00:00",
+      "checkedAt": "2026-11-23T11:35:57.686975+00:00",
       "paperId": "b2432a7626bd0a4e1f427a59e32b87f75b67204e",
       "title": "The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence",
       "externalIds": {
@@ -1387,9 +1387,9 @@
       }
     },
     "2605.26579": {
-      "citationCount": 5,
+      "citationCount": 6,
       "url": "https://www.semanticscholar.org/paper/b00e2b10cb17e215fc6f0d869a286537875b24da",
-      "checkedAt": "2026-11-12T10:30:08.545869+00:00",
+      "checkedAt": "2026-11-23T11:36:40.202108+00:00",
       "paperId": "b00e2b10cb17e215fc6f0d869a286537875b24da",
       "title": "Focal Reward: Balanced Reinforcement Learning under Rubric-Based Rewards",
       "externalIds": {
@@ -1400,9 +1400,9 @@
       }
     },
     "2606.13392": {
-      "citationCount": 50,
+      "citationCount": 54,
       "url": "https://www.semanticscholar.org/paper/f67a29537aa3f04aae5aac40f6b4e02972b4be27",
-      "checkedAt": "2026-11-12T10:30:54.040440+00:00",
+      "checkedAt": "2026-11-23T11:37:17.103565+00:00",
       "paperId": "f67a29537aa3f04aae5aac40f6b4e02972b4be27",
       "title": "MiniMax Sparse Attention",
       "externalIds": {
@@ -1415,7 +1415,7 @@
     "2606.13473": {
       "citationCount": 3,
       "url": "https://www.semanticscholar.org/paper/33a1741fb2d3e7ac05649ef34c1b0a111fd8d5cf",
-      "checkedAt": "2026-11-12T10:31:36.895330+00:00",
+      "checkedAt": "2026-11-23T11:38:50.146644+00:00",
       "paperId": "33a1741fb2d3e7ac05649ef34c1b0a111fd8d5cf",
       "title": "MaxProof: Scaling Mathematical Proof with Generative-Verifier RL and Population-Level Test-Time Scaling",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2603.15031",
-  "rateLimitedAt": "2026-11-22T10:34:56.975404+00:00",
-  "rateLimitedTitle": "Attention Residuals"
+  "resumeFrom": "2606.19348",
+  "rateLimitedAt": "2026-11-23T11:41:04.221759+00:00",
+  "rateLimitedTitle": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence"
 }
