@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T11:40:02.863066+00:00",
+  "checkedAt": "2026-11-26T11:44:38.458345+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -649,9 +649,9 @@
       }
     },
     "2606.19348": {
-      "citationCount": 1486,
+      "citationCount": 1617,
       "url": "https://www.semanticscholar.org/paper/c055403632ddca2292e8cb62e5e60ba12e65dd25",
-      "checkedAt": "2026-11-12T10:32:02.051765+00:00",
+      "checkedAt": "2026-11-26T11:44:38.458345+00:00",
       "paperId": "c055403632ddca2292e8cb62e5e60ba12e65dd25",
       "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2606.19348",
-  "rateLimitedAt": "2026-11-25T11:56:05.870441+00:00",
-  "rateLimitedTitle": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence"
+  "resumeFrom": "2606.30406",
+  "rateLimitedAt": "2026-11-26T11:45:40.275142+00:00",
+  "rateLimitedTitle": "MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training"
 }
