@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T11:44:38.458345+00:00",
+  "checkedAt": "2026-11-28T11:12:44.044765+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -863,14 +863,14 @@
       }
     },
     "2606.30406": {
-      "citationCount": 95,
+      "citationCount": 115,
       "url": "https://www.semanticscholar.org/paper/c005c0cab28d02c214b821878fd9dad76b3f715f",
-      "checkedAt": "2026-11-12T10:32:14.616663+00:00",
+      "checkedAt": "2026-11-28T11:12:44.044765+00:00",
       "paperId": "c005c0cab28d02c214b821878fd9dad76b3f715f",
       "title": "MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training",
       "externalIds": {
-        "DBLP": "journals/corr/abs-2606-30406",
         "ArXiv": "2606.30406",
+        "DBLP": "journals/corr/abs-2606-30406",
         "DOI": "10.48550/arXiv.2606.30406",
         "CorpusId": 289684667
       }
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2606.30406",
-  "rateLimitedAt": "2026-11-27T11:39:14.122836+00:00",
-  "rateLimitedTitle": "MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training"
+  "resumeFrom": "2607.02770",
+  "rateLimitedAt": "2026-11-28T11:13:45.558840+00:00",
+  "rateLimitedTitle": "Gemma 4 Technical Report"
 }
