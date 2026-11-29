@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T11:12:44.044765+00:00",
+  "checkedAt": "2026-11-29T11:19:06.554820+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -660,9 +660,9 @@
       }
     },
     "2607.02770": {
-      "citationCount": 369,
+      "citationCount": 476,
       "url": "https://www.semanticscholar.org/paper/bae8d2f66cd289f690db7d3f89e2951e34229d8e",
-      "checkedAt": "2026-11-12T10:32:27.024092+00:00",
+      "checkedAt": "2026-11-29T11:17:14.022408+00:00",
       "paperId": "bae8d2f66cd289f690db7d3f89e2951e34229d8e",
       "title": "Gemma 4 Technical Report",
       "externalIds": {
@@ -673,9 +673,9 @@
       }
     },
     "2607.24653": {
-      "citationCount": 149,
+      "citationCount": 182,
       "url": "https://www.semanticscholar.org/paper/4ba72bcb0510a905480e79e318cda842d2b0bff1",
-      "checkedAt": "2026-11-13T10:23:16.631527+00:00",
+      "checkedAt": "2026-11-29T11:17:30.763623+00:00",
       "paperId": "4ba72bcb0510a905480e79e318cda842d2b0bff1",
       "title": "Kimi K3: Open Frontier Intelligence",
       "externalIds": {
@@ -684,9 +684,9 @@
       }
     },
     "2608.13505": {
-      "citationCount": 9,
+      "citationCount": 11,
       "url": "https://www.semanticscholar.org/paper/71137b650641f2fc16d1fc094913ab557582d0b8",
-      "checkedAt": "2026-11-13T10:23:18.845445+00:00",
+      "checkedAt": "2026-11-29T11:17:43.056264+00:00",
       "paperId": "71137b650641f2fc16d1fc094913ab557582d0b8",
       "title": "Intern-S2-Preview: Scientific Agentic Foundation Model",
       "externalIds": {
@@ -697,9 +697,9 @@
       }
     },
     "2608.30320": {
-      "citationCount": 82,
+      "citationCount": 110,
       "url": "https://www.semanticscholar.org/paper/8f38affde080c4b41ef4540363e4eebfffa26253",
-      "checkedAt": "2026-11-13T10:23:53.705230+00:00",
+      "checkedAt": "2026-11-29T11:17:57.563402+00:00",
       "paperId": "8f38affde080c4b41ef4540363e4eebfffa26253",
       "title": "On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability",
       "externalIds": {
@@ -712,7 +712,7 @@
     "2609.13356": {
       "citationCount": 0,
       "url": "https://www.semanticscholar.org/paper/5b21150a5fc8704990fcefef09bc12a7cb4e71c3",
-      "checkedAt": "2026-11-13T10:24:40.520403+00:00",
+      "checkedAt": "2026-11-29T11:19:04.381104+00:00",
       "paperId": "5b21150a5fc8704990fcefef09bc12a7cb4e71c3",
       "title": "ZGCM-1: A Fully Open and Extremely Efficient Foundation Model for Math and Agentic Search",
       "externalIds": {
@@ -878,7 +878,7 @@
     "2608.14290": {
       "citationCount": 1,
       "url": "https://www.semanticscholar.org/paper/70bbabcab5f8f6cd7d8d9ea3c2bfe5f1d2d85da0",
-      "checkedAt": "2026-11-13T10:23:31.258803+00:00",
+      "checkedAt": "2026-11-29T11:17:55.357281+00:00",
       "paperId": "70bbabcab5f8f6cd7d8d9ea3c2bfe5f1d2d85da0",
       "title": "Intern-S2-Mobius: Foundation Model with Decoupled Knowledge and Reasoning",
       "externalIds": {
@@ -891,7 +891,7 @@
     "2609.10715": {
       "citationCount": 1,
       "url": "https://www.semanticscholar.org/paper/d26701f78f38ffaa0108d36e9dbc6b04c9706a9d",
-      "checkedAt": "2026-11-13T10:24:38.271012+00:00",
+      "checkedAt": "2026-11-29T11:18:52.139327+00:00",
       "paperId": "d26701f78f38ffaa0108d36e9dbc6b04c9706a9d",
       "title": "NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction",
       "externalIds": {
@@ -902,9 +902,9 @@
       }
     },
     "2609.17488": {
-      "citationCount": 14,
+      "citationCount": 20,
       "url": "https://www.semanticscholar.org/paper/9e5fc979a813f2ccdac5a600ce19408c7f8cc2d4",
-      "checkedAt": "2026-11-13T10:24:52.767892+00:00",
+      "checkedAt": "2026-11-29T11:19:06.554820+00:00",
       "paperId": "9e5fc979a813f2ccdac5a600ce19408c7f8cc2d4",
       "title": "LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence",
       "externalIds": {
@@ -1428,7 +1428,7 @@
     "2607.12395": {
       "citationCount": 2,
       "url": "https://www.semanticscholar.org/paper/3a080768d0555574cb1d9b4d566b2c516d3536e5",
-      "checkedAt": "2026-11-12T10:33:10.198032+00:00",
+      "checkedAt": "2026-11-29T11:17:16.267771+00:00",
       "paperId": "3a080768d0555574cb1d9b4d566b2c516d3536e5",
       "title": "Ring-Zero: Scaling Zero RL to a Trillion Parameters for Emergent Reasoning",
       "externalIds": {
@@ -1439,9 +1439,9 @@
       }
     },
     "2608.30703": {
-      "citationCount": 0,
+      "citationCount": 3,
       "url": "https://www.semanticscholar.org/paper/d3cefd20777c4d69d6d2230733b13a7573461f35",
-      "checkedAt": "2026-11-13T10:24:26.015398+00:00",
+      "checkedAt": "2026-11-29T11:18:39.904405+00:00",
       "paperId": "d3cefd20777c4d69d6d2230733b13a7573461f35",
       "title": "SingProbe Technical Report",
       "externalIds": {
@@ -1501,9 +1501,9 @@
       }
     },
     "2607.22083": {
-      "citationCount": 14,
+      "citationCount": 16,
       "url": "https://www.semanticscholar.org/paper/41c52aa8781b6f49999968299c46acf58b3c8ce8",
-      "checkedAt": "2026-11-12T10:33:12.592271+00:00",
+      "checkedAt": "2026-11-29T11:17:28.528316+00:00",
       "paperId": "41c52aa8781b6f49999968299c46acf58b3c8ce8",
       "title": "Nanbeige4.2-3B: Unlocking Agentic Capabilities in a Compact Model",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2607.02770",
-  "rateLimitedAt": "2026-11-28T11:13:45.558840+00:00",
-  "rateLimitedTitle": "Gemma 4 Technical Report"
+  "resumeFrom": "2609.19969",
+  "rateLimitedAt": "2026-11-29T11:20:07.857026+00:00",
+  "rateLimitedTitle": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression"
 }
