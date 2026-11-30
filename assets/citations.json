@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T11:19:06.554820+00:00",
+  "checkedAt": "2026-11-30T12:43:41.659460+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -723,9 +723,9 @@
       }
     },
     "2609.19969": {
-      "citationCount": 210,
+      "citationCount": 276,
       "url": "https://www.semanticscholar.org/paper/e79f9541258bb9fc026c129f8a0920cfac7a2063",
-      "checkedAt": "2026-11-13T10:24:54.979811+00:00",
+      "checkedAt": "2026-11-30T12:43:19.356507+00:00",
       "paperId": "e79f9541258bb9fc026c129f8a0920cfac7a2063",
       "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
       "externalIds": {
@@ -1452,9 +1452,9 @@
       }
     },
     "2609.24197": {
-      "citationCount": 3,
+      "citationCount": 4,
       "url": "https://www.semanticscholar.org/paper/26342a73ff54fa5e9a3fc72616d778ff969e23cc",
-      "checkedAt": "2026-11-13T10:24:57.186507+00:00",
+      "checkedAt": "2026-11-30T12:43:41.659460+00:00",
       "paperId": "26342a73ff54fa5e9a3fc72616d778ff969e23cc",
       "title": "H-Spec: Parallel Speculative Decoding Without a Drafter-Side KV Cache",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2609.19969",
-  "rateLimitedAt": "2026-11-29T11:20:07.857026+00:00",
-  "rateLimitedTitle": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression"
+  "resumeFrom": "2609.26368",
+  "rateLimitedAt": "2026-11-30T12:44:44.051393+00:00",
+  "rateLimitedTitle": "HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing"
 }
