@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T03:48:37.638333+00:00",
+  "checkedAt": "2026-12-05T11:23:26.632298+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -747,9 +747,9 @@
       }
     },
     "2610.11959": {
-      "citationCount": 15,
+      "citationCount": 37,
       "url": "https://www.semanticscholar.org/paper/ca78769b3bef2fba556fac63b6a9cc2abe7fbb75",
-      "checkedAt": "2026-11-13T10:25:05.938384+00:00",
+      "checkedAt": "2026-12-05T11:23:14.384447+00:00",
       "paperId": "ca78769b3bef2fba556fac63b6a9cc2abe7fbb75",
       "title": "MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement",
       "externalIds": {
@@ -1465,9 +1465,9 @@
       }
     },
     "2610.00888": {
-      "citationCount": 0,
+      "citationCount": 1,
       "url": "https://www.semanticscholar.org/paper/2a572870af817f283bece43d35cf8fe21ed27701",
-      "checkedAt": "2026-11-13T10:25:03.781130+00:00",
+      "checkedAt": "2026-12-05T11:22:52.071785+00:00",
       "paperId": "2a572870af817f283bece43d35cf8fe21ed27701",
       "title": "Match the Distribution, Not the Compute: Post-Training Multi-Token Prediction Heads",
       "externalIds": {
@@ -1478,7 +1478,7 @@
     "2610.13990": {
       "citationCount": 1,
       "url": "https://www.semanticscholar.org/paper/dc56c39ddbaa1ce6195f051e5c444d3e670cb74d",
-      "checkedAt": "2026-11-13T10:25:08.142783+00:00",
+      "checkedAt": "2026-12-05T11:23:26.632298+00:00",
       "paperId": "dc56c39ddbaa1ce6195f051e5c444d3e670cb74d",
       "title": "DoSA: Dots Sparse Attention",
       "externalIds": {
@@ -1527,7 +1527,5 @@
       }
     }
   },
-  "resumeFrom": "2610.00888",
-  "rateLimitedAt": "2026-12-04T03:49:39.143112+00:00",
-  "rateLimitedTitle": "Match the Distribution, Not the Compute: Post-Training Multi-Token Prediction Heads"
+  "resumeFrom": null
 }
