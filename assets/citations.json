@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T11:16:24.866815+00:00",
+  "checkedAt": "2026-12-11T18:54:58.826505+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4201,
@@ -966,9 +966,9 @@
       }
     },
     "2303.13506": {
-      "citationCount": 189,
+      "citationCount": 191,
       "url": "https://www.semanticscholar.org/paper/9e4980cb927b803d375c5796f4a2eb3a7fe0555d",
-      "checkedAt": "2026-11-14T09:41:58.024577+00:00",
+      "checkedAt": "2026-12-11T18:54:15.728949+00:00",
       "paperId": "9e4980cb927b803d375c5796f4a2eb3a7fe0555d",
       "title": "The Quantization Model of Neural Scaling",
       "externalIds": {
@@ -979,14 +979,14 @@
       }
     },
     "2305.09781": {
-      "citationCount": 536,
+      "citationCount": 584,
       "url": "https://www.semanticscholar.org/paper/f0c31511134abdd23f990310e8a2f2eb3a629b62",
-      "checkedAt": "2026-11-14T09:42:00.353936+00:00",
+      "checkedAt": "2026-12-11T18:54:58.826505+00:00",
       "paperId": "f0c31511134abdd23f990310e8a2f2eb3a629b62",
       "title": "SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification",
       "externalIds": {
-        "ArXiv": "2305.09781",
         "DBLP": "conf/asplos/MiaoOZCWZWZYSSC24",
+        "ArXiv": "2305.09781",
         "DOI": "10.1145/3620666.3651335",
         "CorpusId": 267094734
       }
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2303.13506",
-  "rateLimitedAt": "2026-12-10T17:32:41.748469+00:00",
-  "rateLimitedTitle": "The Quantization Model of Neural Scaling"
+  "resumeFrom": "2305.10429",
+  "rateLimitedAt": "2026-12-11T18:56:11.845946+00:00",
+  "rateLimitedTitle": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining"
 }
