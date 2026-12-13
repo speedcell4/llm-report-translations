@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-11T18:54:58.826505+00:00",
+  "checkedAt": "2026-12-13T16:55:07.718029+00:00",
   "reports": {
     "2310.06825": {
-      "citationCount": 4201,
+      "citationCount": 4359,
       "url": "https://www.semanticscholar.org/paper/db633c6b1c286c0386f0078d8a2e6224e03a6227",
-      "checkedAt": "2026-11-14T09:42:44.723091+00:00",
+      "checkedAt": "2026-12-13T16:54:47.876289+00:00",
       "paperId": "db633c6b1c286c0386f0078d8a2e6224e03a6227",
       "title": "Mistral 7B",
       "externalIds": {
-        "ArXiv": "2310.06825",
         "DBLP": "journals/corr/abs-2310-06825",
+        "ArXiv": "2310.06825",
         "DOI": "10.48550/arXiv.2310.06825",
         "CorpusId": 263830494
       }
     },
     "2401.04088": {
-      "citationCount": 2297,
+      "citationCount": 2379,
       "url": "https://www.semanticscholar.org/paper/411114f989a3d1083d90afd265103132fee94ebe",
-      "checkedAt": "2026-11-14T09:42:57.212546+00:00",
+      "checkedAt": "2026-12-13T16:54:50.487888+00:00",
       "paperId": "411114f989a3d1083d90afd265103132fee94ebe",
       "title": "Mixtral of Experts",
       "externalIds": {
@@ -28,9 +28,9 @@
       }
     },
     "2401.06066": {
-      "citationCount": 1320,
+      "citationCount": 1402,
       "url": "https://www.semanticscholar.org/paper/16d6e1ed1cf72212f6154644f3aa59d18bc95fda",
-      "checkedAt": "2026-11-14T09:43:09.616160+00:00",
+      "checkedAt": "2026-12-13T16:55:02.999052+00:00",
       "paperId": "16d6e1ed1cf72212f6154644f3aa59d18bc95fda",
       "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
       "externalIds": {
@@ -838,9 +838,9 @@
       }
     },
     "2306.11644": {
-      "citationCount": 695,
+      "citationCount": 727,
       "url": "https://www.semanticscholar.org/paper/2922768fd451ecdb45f48c1a83eb57f54a91221b",
-      "checkedAt": "2026-11-14T09:42:30.153197+00:00",
+      "checkedAt": "2026-12-13T16:54:33.054952+00:00",
       "paperId": "2922768fd451ecdb45f48c1a83eb57f54a91221b",
       "title": "Textbooks Are All You Need",
       "externalIds": {
@@ -992,9 +992,9 @@
       }
     },
     "2305.10429": {
-      "citationCount": 506,
+      "citationCount": 533,
       "url": "https://www.semanticscholar.org/paper/9b4f7c97c0b83a80c32bc0b93595cbcfb4ecb16d",
-      "checkedAt": "2026-11-14T09:42:02.879828+00:00",
+      "checkedAt": "2026-12-13T16:54:05.427806+00:00",
       "paperId": "9b4f7c97c0b83a80c32bc0b93595cbcfb4ecb16d",
       "title": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining",
       "externalIds": {
@@ -1005,9 +1005,9 @@
       }
     },
     "2305.16264": {
-      "citationCount": 514,
+      "citationCount": 543,
       "url": "https://www.semanticscholar.org/paper/9e16d8cc6096ec0d2733a4ecf41ce09d9a4bd19c",
-      "checkedAt": "2026-11-14T09:42:15.316848+00:00",
+      "checkedAt": "2026-12-13T16:54:07.763463+00:00",
       "paperId": "9e16d8cc6096ec0d2733a4ecf41ce09d9a4bd19c",
       "title": "Scaling Data-Constrained Language Models",
       "externalIds": {
@@ -1018,9 +1018,9 @@
       }
     },
     "2305.19466": {
-      "citationCount": 480,
+      "citationCount": 508,
       "url": "https://www.semanticscholar.org/paper/6f6e2e0311589a9af045f6acd00b7dee6d19fce4",
-      "checkedAt": "2026-11-14T09:42:17.708536+00:00",
+      "checkedAt": "2026-12-13T16:54:20.361783+00:00",
       "paperId": "6f6e2e0311589a9af045f6acd00b7dee6d19fce4",
       "title": "The Impact of Positional Encoding on Length Generalization in Transformers",
       "externalIds": {
@@ -1031,9 +1031,9 @@
       }
     },
     "2401.07851": {
-      "citationCount": 374,
+      "citationCount": 405,
       "url": "https://www.semanticscholar.org/paper/0cee098244c9978032702862a43a09f468f691a4",
-      "checkedAt": "2026-11-14T09:43:12.106543+00:00",
+      "checkedAt": "2026-12-13T16:55:05.368999+00:00",
       "paperId": "0cee098244c9978032702862a43a09f468f691a4",
       "title": "Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding",
       "externalIds": {
@@ -1044,9 +1044,9 @@
       }
     },
     "2401.10774": {
-      "citationCount": 1097,
+      "citationCount": 1209,
       "url": "https://www.semanticscholar.org/paper/57e7af0b69325fafb371ef5d502e39ef9c90ef7e",
-      "checkedAt": "2026-11-14T09:44:15.183653+00:00",
+      "checkedAt": "2026-12-13T16:55:07.718029+00:00",
       "paperId": "57e7af0b69325fafb371ef5d502e39ef9c90ef7e",
       "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2305.10429",
-  "rateLimitedAt": "2026-12-12T17:35:12.940584+00:00",
-  "rateLimitedTitle": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining"
+  "resumeFrom": "2401.15077",
+  "rateLimitedAt": "2026-12-13T16:56:09.249959+00:00",
+  "rateLimitedTitle": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty"
 }
