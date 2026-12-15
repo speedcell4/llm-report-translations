@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T18:15:50.167980+00:00",
+  "checkedAt": "2026-12-15T22:31:56.483913+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -41,9 +41,9 @@
       }
     },
     "2402.03300": {
-      "citationCount": 10989,
+      "citationCount": 12073,
       "url": "https://www.semanticscholar.org/paper/35b142ea69598e6241f0011312128031df55895c",
-      "checkedAt": "2026-11-14T09:44:42.809470+00:00",
+      "checkedAt": "2026-12-15T22:27:39.534976+00:00",
       "paperId": "35b142ea69598e6241f0011312128031df55895c",
       "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
       "externalIds": {
@@ -54,9 +54,9 @@
       }
     },
     "2402.04617": {
-      "citationCount": 256,
+      "citationCount": 289,
       "url": "https://www.semanticscholar.org/paper/26e13e1da4f47c93c9ad0daf9cc9e2bb4ffd063d",
-      "checkedAt": "2026-11-14T09:45:26.060256+00:00",
+      "checkedAt": "2026-12-15T22:27:52.354129+00:00",
       "paperId": "26e13e1da4f47c93c9ad0daf9cc9e2bb4ffd063d",
       "title": "InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory",
       "externalIds": {
@@ -67,9 +67,9 @@
       }
     },
     "2402.06332": {
-      "citationCount": 141,
+      "citationCount": 145,
       "url": "https://www.semanticscholar.org/paper/af1d4a4141eaf52384ca85f1d468443f8f3d5c06",
-      "checkedAt": "2026-11-14T09:46:08.874611+00:00",
+      "checkedAt": "2026-12-15T22:29:05.268592+00:00",
       "paperId": "af1d4a4141eaf52384ca85f1d468443f8f3d5c06",
       "title": "InternLM-Math: Open Math Large Language Models Toward Verifiable Reasoning",
       "externalIds": {
@@ -80,9 +80,9 @@
       }
     },
     "2403.17297": {
-      "citationCount": 452,
+      "citationCount": 463,
       "url": "https://www.semanticscholar.org/paper/75b2ae5ee35611ecfbd3dc2c3d0799cfb4fd98e4",
-      "checkedAt": "2026-11-14T09:46:41.613983+00:00",
+      "checkedAt": "2026-12-15T22:29:38.141330+00:00",
       "paperId": "75b2ae5ee35611ecfbd3dc2c3d0799cfb4fd98e4",
       "title": "InternLM2 Technical Report",
       "externalIds": {
@@ -93,14 +93,14 @@
       }
     },
     "2406.11704": {
-      "citationCount": 142,
+      "citationCount": 145,
       "url": "https://www.semanticscholar.org/paper/d0e7353189feb4501c637b7008ff993de603c3f0",
-      "checkedAt": "2026-11-14T09:47:29.100400+00:00",
+      "checkedAt": "2026-12-15T22:31:56.483913+00:00",
       "paperId": "d0e7353189feb4501c637b7008ff993de603c3f0",
       "title": "Nemotron-4 340B Technical Report",
       "externalIds": {
-        "DBLP": "journals/corr/abs-2406-11704",
         "ArXiv": "2406.11704",
+        "DBLP": "journals/corr/abs-2406-11704",
         "DOI": "10.48550/arXiv.2406.11704",
         "CorpusId": 270493785
       }
@@ -771,9 +771,9 @@
       }
     },
     "2402.00159": {
-      "citationCount": 604,
+      "citationCount": 628,
       "url": "https://www.semanticscholar.org/paper/ad1bb59e3e18a0dd8503c3961d6074f162baf710",
-      "checkedAt": "2026-11-14T09:44:40.488082+00:00",
+      "checkedAt": "2026-12-15T22:27:06.328829+00:00",
       "paperId": "ad1bb59e3e18a0dd8503c3961d6074f162baf710",
       "title": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
       "externalIds": {
@@ -1070,9 +1070,9 @@
       }
     },
     "2404.10102": {
-      "citationCount": 74,
+      "citationCount": 77,
       "url": "https://www.semanticscholar.org/paper/2cfe76f2fcb272fd0dde67b5468cdc462416fd38",
-      "checkedAt": "2026-11-14T09:46:43.891332+00:00",
+      "checkedAt": "2026-12-15T22:29:50.718242+00:00",
       "paperId": "2cfe76f2fcb272fd0dde67b5468cdc462416fd38",
       "title": "Chinchilla Scaling: A replication attempt",
       "externalIds": {
@@ -1083,14 +1083,14 @@
       }
     },
     "2404.19737": {
-      "citationCount": 477,
+      "citationCount": 532,
       "url": "https://www.semanticscholar.org/paper/b9c289f141c54ab465a885fb7be7936d98e8c853",
-      "checkedAt": "2026-11-14T09:47:16.608899+00:00",
+      "checkedAt": "2026-12-15T22:30:53.576035+00:00",
       "paperId": "b9c289f141c54ab465a885fb7be7936d98e8c853",
       "title": "Better & Faster Large Language Models via Multi-token Prediction",
       "externalIds": {
-        "DBLP": "journals/corr/abs-2404-19737",
         "ArXiv": "2404.19737",
+        "DBLP": "journals/corr/abs-2404-19737",
         "DOI": "10.48550/arXiv.2404.19737",
         "CorpusId": 269457456
       }
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2402.00159",
-  "rateLimitedAt": "2026-12-14T18:17:22.587141+00:00",
-  "rateLimitedTitle": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research"
+  "resumeFrom": "2406.11794",
+  "rateLimitedAt": "2026-12-15T22:32:58.286137+00:00",
+  "rateLimitedTitle": "DataComp-LM: In search of the next generation of training sets for language models"
 }
