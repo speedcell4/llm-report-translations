@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T22:31:56.483913+00:00",
+  "checkedAt": "2026-12-18T09:01:19.372231+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -106,9 +106,9 @@
       }
     },
     "2406.11794": {
-      "citationCount": 480,
+      "citationCount": 520,
       "url": "https://www.semanticscholar.org/paper/874e957f6bcbfeb9f69d4475456abb13335ec05b",
-      "checkedAt": "2026-11-14T09:48:01.632948+00:00",
+      "checkedAt": "2026-12-18T09:01:19.372231+00:00",
       "paperId": "874e957f6bcbfeb9f69d4475456abb13335ec05b",
       "title": "DataComp-LM: In search of the next generation of training sets for language models",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2406.11794",
-  "rateLimitedAt": "2026-12-17T09:06:19.540209+00:00",
-  "rateLimitedTitle": "DataComp-LM: In search of the next generation of training sets for language models"
+  "resumeFrom": "2406.12907",
+  "rateLimitedAt": "2026-12-18T09:02:20.810562+00:00",
+  "rateLimitedTitle": "Reconciling Kaplan and Chinchilla Scaling Laws"
 }
