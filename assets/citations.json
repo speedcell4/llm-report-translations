@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T09:01:19.372231+00:00",
+  "checkedAt": "2026-12-19T08:54:11.868069+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -119,9 +119,9 @@
       }
     },
     "2406.17557": {
-      "citationCount": 1503,
+      "citationCount": 1687,
       "url": "https://www.semanticscholar.org/paper/b83a9e35c3aeeb37708e362473c7617d59b815b5",
-      "checkedAt": "2026-11-14T09:49:06.949778+00:00",
+      "checkedAt": "2026-12-19T08:48:42.425697+00:00",
       "paperId": "b83a9e35c3aeeb37708e362473c7617d59b815b5",
       "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
       "externalIds": {
@@ -132,9 +132,9 @@
       }
     },
     "2407.21783": {
-      "citationCount": 21067,
+      "citationCount": 22280,
       "url": "https://www.semanticscholar.org/paper/9da8ea6466d7142703d8771d8dcea44e19304abb",
-      "checkedAt": "2026-11-15T10:13:14.820413+00:00",
+      "checkedAt": "2026-12-19T08:48:58.938841+00:00",
       "paperId": "9da8ea6466d7142703d8771d8dcea44e19304abb",
       "title": "The Llama 3 Herd of Models",
       "externalIds": {
@@ -143,9 +143,9 @@
       }
     },
     "2408.15664": {
-      "citationCount": 259,
+      "citationCount": 293,
       "url": "https://www.semanticscholar.org/paper/3574c479f248b83a01035c5fafb01793013cc467",
-      "checkedAt": "2026-11-15T10:13:37.351948+00:00",
+      "checkedAt": "2026-12-19T08:50:01.327883+00:00",
       "paperId": "3574c479f248b83a01035c5fafb01793013cc467",
       "title": "Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts",
       "externalIds": {
@@ -156,9 +156,9 @@
       }
     },
     "2409.02060": {
-      "citationCount": 400,
+      "citationCount": 434,
       "url": "https://www.semanticscholar.org/paper/817632c42e735911e14b89e851ceaf54ba2ad25f",
-      "checkedAt": "2026-11-15T10:13:49.671710+00:00",
+      "checkedAt": "2026-12-19T08:50:03.556511+00:00",
       "paperId": "817632c42e735911e14b89e851ceaf54ba2ad25f",
       "title": "OLMoE: Open Mixture-of-Experts Language Models",
       "externalIds": {
@@ -169,9 +169,9 @@
       }
     },
     "2409.12122": {
-      "citationCount": 1254,
+      "citationCount": 1306,
       "url": "https://www.semanticscholar.org/paper/9fb201282f53a4ce89f28cbe5026af78912aa8c1",
-      "checkedAt": "2026-11-15T10:14:22.522821+00:00",
+      "checkedAt": "2026-12-19T08:50:35.821661+00:00",
       "paperId": "9fb201282f53a4ce89f28cbe5026af78912aa8c1",
       "title": "Qwen2.5-Math Technical Report: Toward Mathematical Expert Model via Self-Improvement",
       "externalIds": {
@@ -182,9 +182,9 @@
       }
     },
     "2412.19437": {
-      "citationCount": 4477,
+      "citationCount": 4740,
       "url": "https://www.semanticscholar.org/paper/5b6fdb2aea424d02c141da81d62b04d739d62b96",
-      "checkedAt": "2026-11-15T10:14:57.289463+00:00",
+      "checkedAt": "2026-12-19T08:51:40.391617+00:00",
       "paperId": "5b6fdb2aea424d02c141da81d62b04d739d62b96",
       "title": "DeepSeek-V3 Technical Report",
       "externalIds": {
@@ -193,9 +193,9 @@
       }
     },
     "2501.00656": {
-      "citationCount": 321,
+      "citationCount": 366,
       "url": "https://www.semanticscholar.org/paper/685418141037ca44bb60b0b09d40fe521ec9e734",
-      "checkedAt": "2026-11-15T10:15:40.021496+00:00",
+      "checkedAt": "2026-12-19T08:52:12.702137+00:00",
       "paperId": "685418141037ca44bb60b0b09d40fe521ec9e734",
       "title": "2 OLMo 2 Furious",
       "externalIds": {
@@ -206,24 +206,24 @@
       }
     },
     "2501.12948": {
-      "citationCount": 6099,
-      "url": "https://www.semanticscholar.org/paper/2eed1fad9bbf887d4395de40f20144c4fafefd7f",
-      "checkedAt": "2026-11-15T10:16:35.336688+00:00",
-      "paperId": "2eed1fad9bbf887d4395de40f20144c4fafefd7f",
+      "citationCount": 7045,
+      "url": "https://www.semanticscholar.org/paper/bf76cb3bd7a54c60138f9523ffb462a486c4807b",
+      "checkedAt": "2026-12-19T08:53:57.382879+00:00",
+      "paperId": "bf76cb3bd7a54c60138f9523ffb462a486c4807b",
       "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
       "externalIds": {
-        "ArXiv": "2501.12948",
         "DBLP": "journals/nature/GuoYZSWZXZMBZY025",
         "PubMedCentral": "12443585",
+        "ArXiv": "2501.12948",
         "DOI": "10.1038/s41586-025-09422-z",
-        "CorpusId": 275789950,
+        "CorpusId": 284488789,
         "PubMed": "40962978"
       }
     },
     "2501.15383": {
-      "citationCount": 214,
+      "citationCount": 228,
       "url": "https://www.semanticscholar.org/paper/71b7a18e75dc540c889be080f4206460359ea20d",
-      "checkedAt": "2026-11-15T10:16:37.547285+00:00",
+      "checkedAt": "2026-12-19T08:53:59.582327+00:00",
       "paperId": "71b7a18e75dc540c889be080f4206460359ea20d",
       "title": "Qwen2.5-1M Technical Report",
       "externalIds": {
@@ -234,9 +234,9 @@
       }
     },
     "2502.02737": {
-      "citationCount": 448,
+      "citationCount": 536,
       "url": "https://www.semanticscholar.org/paper/54145fcb714653b1143bef312fdac821cccbfb62",
-      "checkedAt": "2026-11-15T10:17:13.572797+00:00",
+      "checkedAt": "2026-12-19T08:54:11.868069+00:00",
       "paperId": "54145fcb714653b1143bef312fdac821cccbfb62",
       "title": "SmolLM2: When Smol Goes Big - Data-Centric Training of a Small Language Model",
       "externalIds": {
@@ -784,9 +784,9 @@
       }
     },
     "2412.02595": {
-      "citationCount": 183,
+      "citationCount": 193,
       "url": "https://www.semanticscholar.org/paper/9b032d641fed0cb33af71f06a40fdf8ac27c5dfe",
-      "checkedAt": "2026-11-15T10:14:55.002590+00:00",
+      "checkedAt": "2026-12-19T08:51:38.164899+00:00",
       "paperId": "9b032d641fed0cb33af71f06a40fdf8ac27c5dfe",
       "title": "Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset",
       "externalIds": {
@@ -1096,9 +1096,9 @@
       }
     },
     "2406.12907": {
-      "citationCount": 44,
+      "citationCount": 47,
       "url": "https://www.semanticscholar.org/paper/df6227869dd72951c9c46f02cd65f6b588f129ab",
-      "checkedAt": "2026-11-14T09:48:34.304995+00:00",
+      "checkedAt": "2026-12-19T08:48:40.280516+00:00",
       "paperId": "df6227869dd72951c9c46f02cd65f6b588f129ab",
       "title": "Reconciling Kaplan and Chinchilla Scaling Laws",
       "externalIds": {
@@ -1109,9 +1109,9 @@
       }
     },
     "2406.19146": {
-      "citationCount": 102,
+      "citationCount": 108,
       "url": "https://www.semanticscholar.org/paper/5585191b1b479346ecf173be3b35c8313b77d457",
-      "checkedAt": "2026-11-14T09:49:49.740482+00:00",
+      "checkedAt": "2026-12-19T08:48:44.577997+00:00",
       "paperId": "5585191b1b479346ecf173be3b35c8313b77d457",
       "title": "Resolving Discrepancies in Compute-Optimal Scaling of Language Models",
       "externalIds": {
@@ -1122,9 +1122,9 @@
       }
     },
     "2407.01492": {
-      "citationCount": 209,
+      "citationCount": 227,
       "url": "https://www.semanticscholar.org/paper/e8053a7b234d2936cbc993a4f2b13ec63eb6ec90",
-      "checkedAt": "2026-11-14T09:50:22.574709+00:00",
+      "checkedAt": "2026-12-19T08:48:46.717011+00:00",
       "paperId": "e8053a7b234d2936cbc993a4f2b13ec63eb6ec90",
       "title": "RegMix: Data Mixture as Regression for Language Model Pre-training",
       "externalIds": {
@@ -1135,9 +1135,9 @@
       }
     },
     "2501.08313": {
-      "citationCount": 195,
+      "citationCount": 211,
       "url": "https://www.semanticscholar.org/paper/b4d0f1237431cbc73db16685771790541c8c246a",
-      "checkedAt": "2026-11-15T10:16:22.858280+00:00",
+      "checkedAt": "2026-12-19T08:52:45.014182+00:00",
       "paperId": "b4d0f1237431cbc73db16685771790541c8c246a",
       "title": "MiniMax-01: Scaling Foundation Models with Lightning Attention",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2406.12907",
-  "rateLimitedAt": "2026-12-18T09:02:20.810562+00:00",
-  "rateLimitedTitle": "Reconciling Kaplan and Chinchilla Scaling Laws"
+  "resumeFrom": "2502.11089",
+  "rateLimitedAt": "2026-12-19T08:55:13.081281+00:00",
+  "rateLimitedTitle": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention"
 }
