@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T08:54:11.868069+00:00",
+  "checkedAt": "2026-12-20T08:56:18.456295+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -247,9 +247,9 @@
       }
     },
     "2502.11089": {
-      "citationCount": 630,
+      "citationCount": 717,
       "url": "https://www.semanticscholar.org/paper/23c2e21b6a5789724715f2986fdc586a517ffe57",
-      "checkedAt": "2026-11-15T10:18:16.251944+00:00",
+      "checkedAt": "2026-12-20T08:54:39.883651+00:00",
       "paperId": "23c2e21b6a5789724715f2986fdc586a517ffe57",
       "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
       "externalIds": {
@@ -260,9 +260,9 @@
       }
     },
     "2502.13189": {
-      "citationCount": 254,
+      "citationCount": 299,
       "url": "https://www.semanticscholar.org/paper/d281440cd94ed477c4a07e63d3149c377eaa0798",
-      "checkedAt": "2026-11-15T10:18:28.660444+00:00",
+      "checkedAt": "2026-12-20T08:55:22.792762+00:00",
       "paperId": "d281440cd94ed477c4a07e63d3149c377eaa0798",
       "title": "MoBA: Mixture of Block Attention for Long-Context LLMs",
       "externalIds": {
@@ -273,9 +273,9 @@
       }
     },
     "2502.16982": {
-      "citationCount": 509,
+      "citationCount": 590,
       "url": "https://www.semanticscholar.org/paper/1d239507d99278b79b85c04eab7b59fd7e3e3216",
-      "checkedAt": "2026-11-15T10:19:01.200128+00:00",
+      "checkedAt": "2026-12-20T08:56:05.833787+00:00",
       "paperId": "1d239507d99278b79b85c04eab7b59fd7e3e3216",
       "title": "Muon is Scalable for LLM Training",
       "externalIds": {
@@ -1146,9 +1146,9 @@
       }
     },
     "2502.19732": {
-      "citationCount": 29,
+      "citationCount": 31,
       "url": "https://www.semanticscholar.org/paper/adb0c91669f211d3e99590d8efb1a6d06aabf016",
-      "checkedAt": "2026-11-15T10:19:03.730788+00:00",
+      "checkedAt": "2026-12-20T08:56:18.456295+00:00",
       "paperId": "adb0c91669f211d3e99590d8efb1a6d06aabf016",
       "title": "Speculative Decoding and Beyond: An In-Depth Survey of Techniques",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2502.11089",
-  "rateLimitedAt": "2026-12-19T08:55:13.081281+00:00",
-  "rateLimitedTitle": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention"
+  "resumeFrom": "2503.19786",
+  "rateLimitedAt": "2026-12-20T08:57:20.206258+00:00",
+  "rateLimitedTitle": "Gemma 3 Technical Report"
 }
