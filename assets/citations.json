@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T09:56:47.368500+00:00",
+  "checkedAt": "2026-12-22T09:44:36.041341+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -299,9 +299,9 @@
       }
     },
     "2504.03624": {
-      "citationCount": 111,
+      "citationCount": 136,
       "url": "https://www.semanticscholar.org/paper/8729f7e0711ab94b7276fdd2117ee0e514a56ddd",
-      "checkedAt": "2026-11-17T11:23:37.060617+00:00",
+      "checkedAt": "2026-12-22T09:43:32.886039+00:00",
       "paperId": "8729f7e0711ab94b7276fdd2117ee0e514a56ddd",
       "title": "Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models",
       "externalIds": {
@@ -310,9 +310,9 @@
       }
     },
     "2505.06708": {
-      "citationCount": 398,
+      "citationCount": 460,
       "url": "https://www.semanticscholar.org/paper/a295e71055248f4145257ed88f25503a75a78406",
-      "checkedAt": "2026-11-17T11:24:19.926619+00:00",
+      "checkedAt": "2026-12-22T09:44:36.041341+00:00",
       "paperId": "a295e71055248f4145257ed88f25503a75a78406",
       "title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2504.03624",
-  "rateLimitedAt": "2026-12-21T09:57:49.098055+00:00",
-  "rateLimitedTitle": "Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models"
+  "resumeFrom": "2505.09388",
+  "rateLimitedAt": "2026-12-22T09:45:38.960455+00:00",
+  "rateLimitedTitle": "Qwen3 Technical Report"
 }
