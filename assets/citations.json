@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T09:44:36.041341+00:00",
+  "checkedAt": "2026-12-24T09:43:41.972119+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -323,9 +323,9 @@
       }
     },
     "2505.09388": {
-      "citationCount": 10328,
+      "citationCount": 11769,
       "url": "https://www.semanticscholar.org/paper/d2d84d56f730f81d276a02b48d5d44db5bde0b4a",
-      "checkedAt": "2026-11-17T11:24:32.405253+00:00",
+      "checkedAt": "2026-12-24T09:42:28.941018+00:00",
       "paperId": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a",
       "title": "Qwen3 Technical Report",
       "externalIds": {
@@ -334,9 +334,9 @@
       }
     },
     "2505.17667": {
-      "citationCount": 62,
+      "citationCount": 69,
       "url": "https://www.semanticscholar.org/paper/86284d0046d2746f1403f56053f369baf4f18168",
-      "checkedAt": "2026-11-17T11:25:04.966117+00:00",
+      "checkedAt": "2026-12-24T09:43:41.972119+00:00",
       "paperId": "86284d0046d2746f1403f56053f369baf4f18168",
       "title": "QwenLong-L1: Towards Long-Context Large Reasoning Models with Reinforcement Learning",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2505.09388",
-  "rateLimitedAt": "2026-12-23T09:25:46.232244+00:00",
-  "rateLimitedTitle": "Qwen3 Technical Report"
+  "resumeFrom": "2506.07900",
+  "rateLimitedAt": "2026-12-24T09:44:44.857407+00:00",
+  "rateLimitedTitle": "MiniCPM4: Ultra-Efficient LLMs on End Devices"
 }
