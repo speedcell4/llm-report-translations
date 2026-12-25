@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T09:43:41.972119+00:00",
+  "checkedAt": "2026-12-25T09:44:09.633431+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -347,9 +347,9 @@
       }
     },
     "2506.07900": {
-      "citationCount": 68,
+      "citationCount": 82,
       "url": "https://www.semanticscholar.org/paper/77572987c6a9b72d0b61e7b01f4c28727a78113e",
-      "checkedAt": "2026-11-17T11:25:17.362239+00:00",
+      "checkedAt": "2026-12-25T09:44:09.633431+00:00",
       "paperId": "77572987c6a9b72d0b61e7b01f4c28727a78113e",
       "title": "MiniCPM4: Ultra-Efficient LLMs on End Devices",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2506.07900",
-  "rateLimitedAt": "2026-12-24T09:44:44.857407+00:00",
-  "rateLimitedTitle": "MiniCPM4: Ultra-Efficient LLMs on End Devices"
+  "resumeFrom": "2506.10910",
+  "rateLimitedAt": "2026-12-25T09:45:11.285826+00:00",
+  "rateLimitedTitle": "Magistral"
 }
