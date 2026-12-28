@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T09:18:34.495360+00:00",
+  "checkedAt": "2026-12-28T10:42:47.567524+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -1159,9 +1159,9 @@
       }
     },
     "2506.13585": {
-      "citationCount": 256,
+      "citationCount": 281,
       "url": "https://www.semanticscholar.org/paper/91360031e430be76c20c4b02f3da08c3052d54af",
-      "checkedAt": "2026-11-17T11:25:40.893398+00:00",
+      "checkedAt": "2026-12-28T10:42:47.567524+00:00",
       "paperId": "91360031e430be76c20c4b02f3da08c3052d54af",
       "title": "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2506.13585",
-  "rateLimitedAt": "2026-12-27T09:42:36.155277+00:00",
-  "rateLimitedTitle": "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention"
+  "resumeFrom": "2506.14731",
+  "rateLimitedAt": "2026-12-28T10:43:48.809012+00:00",
+  "rateLimitedTitle": "Ring-lite: Scalable Reasoning via C3PO-Stabilized Reinforcement Learning for LLMs"
 }
