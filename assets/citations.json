@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T10:00:28.901001+00:00",
+  "checkedAt": "2027-01-02T09:47:15.872789+00:00",
   "reports": {
     "2310.06825": {
       "citationCount": 4359,
@@ -373,9 +373,9 @@
       }
     },
     "2507.20534": {
-      "citationCount": 455,
+      "citationCount": 513,
       "url": "https://www.semanticscholar.org/paper/0307bd5ec17c146a0cb8f8592f3027196bdb3f44",
-      "checkedAt": "2026-11-17T11:28:33.397264+00:00",
+      "checkedAt": "2027-01-02T09:47:15.872789+00:00",
       "paperId": "0307bd5ec17c146a0cb8f8592f3027196bdb3f44",
       "title": "Kimi K2: Open Agentic Intelligence",
       "externalIds": {
@@ -1527,7 +1527,7 @@
       }
     }
   },
-  "resumeFrom": "2507.20534",
-  "rateLimitedAt": "2027-01-01T10:32:29.956364+00:00",
-  "rateLimitedTitle": "Kimi K2: Open Agentic Intelligence"
+  "resumeFrom": "2508.06471",
+  "rateLimitedAt": "2027-01-02T09:48:17.247355+00:00",
+  "rateLimitedTitle": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models"
 }
